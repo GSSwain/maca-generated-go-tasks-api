@@ -1,0 +1,13 @@
+# Todo Progress for task: create-a-go-1-27-rest-a-37ddeb (coder)
+
+- [x] T1: Project Scaffolding [SIMPLE] (depends: none)
+- [x] T2: Domain Models [SIMPLE] (depends: T1)
+- [x] T3: Model Unit Tests [SIMPLE] (depends: T2)
+- [x] T4: Thread-Safe Store [MEDIUM] (depends: T3)
+- [x] T5: Store Unit Tests [SIMPLE] (depends: T4)
+- [x] T6: HTTP Handlers [MEDIUM] (depends: T5)
+- [x] T7: Handler Integration Tests [SIMPLE] (depends: T6)
+- [x] T8: Router & Server Setup [SIMPLE] (depends: T7)
+- [ ] Nudge requirement: You have not completed all the steps in the plan. Here is the feedback on what i
+- [ ] Nudge requirement: The QA Engineer ran compile, build, and automated tests (or reviewed testability
+- [ ] Nudge requirement: The Reviewer has audited your code and raised issues / corrections. Here is the 

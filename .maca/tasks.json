@@ -1,0 +1,302 @@
+[
+  {
+    "task_id": "25872cbf0477",
+    "task_name": "create-a-go-1-27-rest-a-37ddeb",
+    "task_description": "Create a Go 1.27 REST API project using standard library net/http for managing tasks (CRUD endpoints: GET /health, GET /tasks, POST /tasks, GET /tasks/{id}, PUT /tasks/{id}, DELETE /tasks/{id}) with a thread-safe in-memory store, JSON validation, go.mod, and unit tests.",
+    "repo_path": "/Users/gsswain/ai-code/code/multi-agent-coding-assistant/output/maca-generated-go-tasks-api",
+    "complexity": "COMPLEX",
+    "model_override": "gemma",
+    "bootstrap_config": {
+      "framework": "Go Standard Library (net/http)",
+      "language": "Go",
+      "go_version": "1.27.5",
+      "router": "net/http",
+      "storage": "in-memory",
+      "features": "['CRUD', 'JSON validation', 'unit tests']",
+      "project_layout": "Flat structure (all files in root)",
+      "testing_framework": "Standard 'testing' package"
+    },
+    "status": "completed",
+    "stage": "completed",
+    "plan_file": ".maca/create-a-go-1-27-rest-a-37ddeb/plan.md",
+    "spec_file": ".maca/create-a-go-1-27-rest-a-37ddeb/spec.md",
+    "generated_files": [
+      ".gitignore",
+      "Makefile",
+      "go.mod",
+      "handlers.go",
+      "main.go",
+      "main_test.go",
+      "models.go",
+      "store.go"
+    ],
+    "created_at": "2026-12-17T00:11:16Z",
+    "updated_at": "2026-12-17T05:37:29Z",
+    "updated_at_ts": 1797485849.070525,
+    "tech_context": {
+      "is_greenfield": true,
+      "language": "Go",
+      "language_version": "",
+      "framework": "Go Standard Library (net/http)",
+      "framework_version": "",
+      "build_tool": "Go Modules",
+      "build_tool_version": "1.27.5",
+      "build_wrapper": "",
+      "package_manager": "",
+      "bundler": "",
+      "test_framework": "",
+      "required_build_files": [
+        "go.mod",
+        "Makefile",
+        ".gitignore"
+      ],
+      "build_commands": [
+        "go build ./...",
+        "go test ./..."
+      ],
+      "build_requirements": [
+        "Generate root `go.mod` declaring module path, resolved Go toolchain version, and dependencies.",
+        "Include a `Makefile` with standard `build`, `test`, and `lint` targets plus idiomatic Go package layout and `*_test.go` unit tests."
+      ],
+      "versions": {
+        "go": {
+          "version": "1.27.5",
+          "release_date": "2026-12-08"
+        }
+      },
+      "bootstrap_config": {
+        "framework": "Go Standard Library (net/http)",
+        "language": "Go",
+        "go_version": "1.27.5",
+        "router": "net/http",
+        "storage": "in-memory",
+        "features": "['CRUD', 'JSON validation', 'unit tests']",
+        "project_layout": "Flat structure (all files in root)",
+        "testing_framework": "Standard 'testing' package"
+      },
+      "official_sources": [
+        {
+          "title": "Go Official Documentation (golang registry)",
+          "url": "https://go.dev/dl/?mode=json",
+          "domain": "go.dev",
+          "version": "1.27.5",
+          "release_date": ""
+        },
+        {
+          "title": "Go Official Documentation",
+          "url": "https://go.dev/doc/",
+          "domain": "go.dev",
+          "version": "1.27.5"
+        }
+      ],
+      "knowledge_cache_hits": [
+        "go"
+      ],
+      "compatibility": {
+        "compatible": true,
+        "checked_via": "web_research",
+        "compatible_build_tool_version": "1.27.5",
+        "issues": [],
+        "recommended_adjustments": {},
+        "notes": [
+          "Go Standard Library (net/http) is natively compatible with the Go toolchain.",
+          "Flat project structure is supported by the standard 'go build' and 'go test' commands.",
+          "No external build tools (like Maven or Gradle) are required for a standard Go project."
+        ]
+      }
+    },
+    "model_coverage": {
+      "model_id": "gemma4:12b-it-q4_K_M",
+      "model_knowledge_cutoff": "2026-12-07",
+      "needs_examples": true,
+      "post_cutoff_technologies": [
+        "go 1.27.5"
+      ],
+      "uncertain_technologies": [],
+      "covered_technologies": [],
+      "reason": "Model 'gemma4:12b-it-q4_K_M' (cutoff: 2026-12-07) predates target tech release(s): go 1.27.5. Injecting official version-specific examples.",
+      "examples_injected": true
+    },
+    "version_examples": {
+      "plan": "[Go 1.27.5] Go 1.27.5 maintains the core language specification with a focus on performance and memory safety. Key features include enhanced range loop semantics, improved iterators (iter package), and continued evolution of the 'go' keyword for concurrency. Standard library updates focus on 'net/http' performance and 'slices' utility improvements.",
+      "spec": "[Go 1.27.5] Go 1.27.5 maintains the core language specification with a focus on performance and memory safety. Key features include enhanced range loop semantics, improved iterators (iter package), and continued evolution of the 'go' keyword for concurrency. Standard library updates focus on 'net/http' performance and 'slices' utility improvements.",
+      "code": "[Go 1.27.5] package main\n\nimport (\n\t\"fmt\"\n\t\"slices\"\n)\n\nfunc main() {\n\tnums := []int{10, 20, 30}\n\t// Using slices package for idiomatic manipulation\\tordered := slices.Sorted(nums)\n\tfmt.Println(ordered)\n}",
+      "tests": "[Go 1.27.5] func TestSum(t *testing.T) {\n\tif got := Sum(2, 3);\n\t   got != 5 {\n\t       t.Errorf(\"Sum(2, 3) = %d; want 5\", got)\n\t   }\n}",
+      "verify": "[Go 1.27.5] Ensure idiomatic Go: use 'gofmt' for formatting, 'go vet' for static analysis, and 'golangci-lint' for comprehensive linting. Prefer 'context.Context' for cancellation propagation. Follow the standard project layout: /cmd for binaries, /internal for private logic, and /pkg for public libraries.",
+      "review": "[Go 1.27.5] Ensure idiomatic Go: use 'gofmt' for formatting, 'go vet' for static analysis, and 'golangci-lint' for comprehensive linting. Prefer 'context.Context' for cancellation propagation. Follow the standard project layout: /cmd for binaries, /internal for private logic, and /pkg for public libraries.",
+      "build": "[Go 1.27.5] go.mod:\nmodule github.com/example/project\n\ngo 1.27.5\n\nMakefile:\nbuild:\n\tgo build -o bin/app ./cmd/main.go\ntest:\n\tgo test ./...\n\t-cover\nlint:\n\tgolangci-lint run"
+    },
+    "subtask_executions": [
+      {
+        "id": "T1",
+        "title": "Project Scaffolding",
+        "complexity": "SIMPLE",
+        "depends_on": [],
+        "target_files": [
+          "go.mod",
+          ".gitignore"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          ".gitignore",
+          "Makefile",
+          "go.mod"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T2",
+        "title": "Domain Models",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T1"
+        ],
+        "target_files": [
+          "models.go"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "models.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T3",
+        "title": "Model Unit Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T2"
+        ],
+        "target_files": [
+          "main_test.go"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "main_test.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T4",
+        "title": "Thread-Safe Store",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T3"
+        ],
+        "target_files": [
+          "store.go",
+          "sync.RWMutex"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "main_test.go",
+          "store.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T5",
+        "title": "Store Unit Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T4"
+        ],
+        "target_files": [
+          "main_test.go"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "handlers.go",
+          "main.go",
+          "main_test.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T6",
+        "title": "HTTP Handlers",
+        "complexity": "MEDIUM",
+        "depends_on": [
+          "T5"
+        ],
+        "target_files": [
+          "handlers.go",
+          "json.NewDecoder",
+          "json.NewEncoder"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "main_test.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T7",
+        "title": "Handler Integration Tests",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T6"
+        ],
+        "target_files": [
+          "main_test.go"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "main.go",
+          "main_test.go"
+        ],
+        "error": ""
+      },
+      {
+        "id": "T8",
+        "title": "Router & Server Setup",
+        "complexity": "SIMPLE",
+        "depends_on": [
+          "T7"
+        ],
+        "target_files": [
+          "main.go",
+          "http.ServeMux"
+        ],
+        "status": "completed",
+        "model_name": "GEMMA",
+        "coder_type": "SPEC",
+        "generated_files": [
+          "main.go"
+        ],
+        "error": ""
+      }
+    ],
+    "qa_report": {
+      "passed": true,
+      "compiled": true,
+      "built": true,
+      "tests_passed": true,
+      "compile_command": "",
+      "build_command": "go build ./...",
+      "test_command": "go test -v ./...",
+      "exit_code": 0,
+      "tests_run": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timed_out": false,
+      "duration_seconds": 1.814,
+      "summary": "All 14 test(s) passed (skipped=0)."
+    }
+  }
+]
